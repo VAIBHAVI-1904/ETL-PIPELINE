@@ -1,0 +1,25 @@
+# Environment — never commit credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data files (may contain sensitive info)
+data/
+
+# Logs
+*.log
+
+# Jupyter (keep out of the refactored repo)
+*.ipynb
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
